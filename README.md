@@ -1,3 +1,5 @@
+**English** | [Español](https://github.com/J0x1N/J0x1N/blob/main/README.es.md)
+
 # Hi, I'm Jose Fernando Prieto 👋
 
 ### Software Engineer · Technical Founder · Full-Stack · AI & Cybersecurity
@@ -5,6 +7,8 @@
 Software Engineer based in Madrid, currently working at **Capgemini**.
 
 I'm also the **CTO & Co-Founder of OUTZERO**, where I lead the development of a global web and mobile platform focused on discovering and sharing nature spots.
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-j0x1n.github.io-34E3A4?style=for-the-badge&logo=githubpages&logoColor=white)](https://j0x1n.github.io/)
 
 - 💼 Software Developer at **Capgemini**
 - 🚀 CTO & Co-Founder of **OUTZERO**
@@ -96,6 +100,30 @@ Python · FastAPI · React · TypeScript · PostgreSQL · Docker
 
 🌐 [Repository](https://github.com/J0x1N/querylens)
 
+### 🛡️ ZeroScope
+
+Command-line tool for penetration testing reconnaissance. It imports scan results, stores the evidence with SHA-256 hashes and generates Markdown reports and Obsidian notes. Experimental, for authorized labs only.
+
+Python · Typer · Rich · SQLite
+
+🌐 [Repository](https://github.com/J0x1N/ZeroScope)
+
+### 🔐 QuantCrypt-RS
+
+Rust migration of [QuantCrypt](https://github.com/aabmets/quantcrypt), the post-quantum file encryption library by Mattias Aabmets. Includes a library and a terminal tool. Public beta, not yet externally audited.
+
+Rust · ML-KEM · ML-DSA · age
+
+🌐 [Repository](https://github.com/J0x1N/quantcrypt-rs)
+
+### ⚡ Cantero y Prieto
+
+Design and development of the corporate website for an electrical installation company in Asturias, from requirements to launch.
+
+React · Tailwind CSS · Vite · JavaScript
+
+🌐 [Official Website](https://www.canteroyprieto.com)
+
 ### 🏡 El Pradón de Santa Marina
 
 Design and development of the complete web presence for a rural accommodation business, combining modern UI/UX with responsive design.
@@ -114,5 +142,6 @@ React · Tailwind CSS · Vite · JavaScript
 ## 🤝 Let's connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Jose%20Prieto-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/jose-prieto18)
+[![Portfolio](https://img.shields.io/badge/Portfolio-j0x1n.github.io-34E3A4?style=for-the-badge&logo=githubpages&logoColor=white)](https://j0x1n.github.io/)
 
 📍 Madrid, Spain
