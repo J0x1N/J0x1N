@@ -94,7 +94,7 @@ Open-source SQL analysis platform designed to inspect query execution plans, und
 
 Python · FastAPI · React · TypeScript · PostgreSQL · Docker
 
-[Code](https://github.com/J0x1N/querylens)
+🌐 [Repository](https://github.com/J0x1N/querylens)
 
 ### 🏡 El Pradón de Santa Marina
 
